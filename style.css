@@ -862,4 +862,11 @@ h3 {
     .footer-nav { flex-direction: column; gap: 16px; }
     .footer-bottom { flex-direction: column; gap: 16px; align-items: center; text-align: center; }
     .edu-item img { display: none !important; }
+
+    .social-card img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
 }
